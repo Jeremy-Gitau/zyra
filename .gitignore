@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing
+coverage/
+*.tsbuildinfo
+
+# Temporary files
+*.tmp
+.cache/
+
+# Python cache (for Linux AT-SPI scripts)
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS specific
+.AppleDouble
+.LSOverride
+
+# Examples output (if any)
+examples/*.log
+examples/temp/
